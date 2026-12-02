@@ -310,5 +310,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796251223428-1",
+    "articleSlug": "make-notion-ai-content-pipeline-tutorial",
+    "platform": "threads",
+    "text": "Tired of manual data entry? Learn how to build an automated lead and content pipeline using Make.com and Notion AI in our latest tutorial.",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/make-notion-ai-content-pipeline-tutorial/?utm_source=threads&utm_medium=social&utm_campaign=make-notion-ai-content-pipeline-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:40:23.428+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796251223428-2",
+    "articleSlug": "make-notion-ai-content-pipeline-tutorial",
+    "platform": "facebook",
+    "text": "Discover how to connect Make.com and Notion AI to create a fully automated lead generation and content pipeline. Read our complete guide today!",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/make-notion-ai-content-pipeline-tutorial/?utm_source=facebook&utm_medium=social&utm_campaign=make-notion-ai-content-pipeline-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:40:23.428+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796251223428-3",
+    "articleSlug": "make-notion-ai-content-pipeline-tutorial",
+    "platform": "x",
+    "text": "Build a bulletproof lead and content pipeline using Make.com and Notion AI. Read our step-by-step tutorial now!",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/make-notion-ai-content-pipeline-tutorial/?utm_source=x&utm_medium=social&utm_campaign=make-notion-ai-content-pipeline-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:40:23.428+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796251223428-4",
+    "articleSlug": "make-notion-ai-content-pipeline-tutorial",
+    "platform": "telegram",
+    "text": "New tutorial alert! Learn how to combine Make.com and Notion AI to automate your lead generation and content workflows.",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/make-notion-ai-content-pipeline-tutorial/?utm_source=telegram&utm_medium=social&utm_campaign=make-notion-ai-content-pipeline-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:40:23.428+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]

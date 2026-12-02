@@ -141,7 +141,7 @@
     ],
     "targetKeyword": "出國 VPN 推薦 飯店 Wi-Fi 安全",
     "priority": 82,
-    "status": "pending"
+    "status": "published"
   },
   {
     "id": "trip-topic-011",
@@ -226,6 +226,60 @@
       "tripcom"
     ],
     "targetKeyword": "VPN 機票比價",
+    "priority": 4,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-017",
+    "slug": "klook-hokkaido-ski-pass-coupon-2026",
+    "title": "2026北海道滑雪行程推薦：Klook滑雪套票與裝備租借優惠攻略",
+    "type": "tutorial",
+    "category": "travel-tw",
+    "tools": [
+      "klook"
+    ],
+    "targetKeyword": "北海道滑雪優惠 2026",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-018",
+    "slug": "agoda-booking-global-hotel-comparison-2026",
+    "title": "2026全球訂房網對決：Agoda與Booking.com隱藏折扣與退訂陷阱解析",
+    "type": "comparison",
+    "category": "travel-tw",
+    "tools": [
+      "agoda",
+      "booking"
+    ],
+    "targetKeyword": "agoda booking 比較 2026",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-019",
+    "slug": "europe-travel-esim-nordvpn-bundle-2026",
+    "title": "2026歐洲自由行必備：Airalo eSIM上網與NordVPN跨區安全指南",
+    "type": "tutorial",
+    "category": "travel-tw",
+    "tools": [
+      "airalo",
+      "nordvpn"
+    ],
+    "targetKeyword": "歐洲旅遊 eSIM VPN",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-020",
+    "slug": "tripcom-flight-booking-coupon-roundup-2026",
+    "title": "2026機票飯店一次搞定：Trip.com訂房省錢秘技與信用卡優惠整理",
+    "type": "roundup",
+    "category": "travel-tw",
+    "tools": [
+      "tripcom"
+    ],
+    "targetKeyword": "Trip.com 機票優惠 2026",
     "priority": 4,
     "status": "pending"
   }

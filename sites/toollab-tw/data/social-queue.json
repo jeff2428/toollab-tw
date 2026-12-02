@@ -322,5 +322,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1796251128421-1",
+    "articleSlug": "make-ai-automation-line-notion-tutorial",
+    "platform": "threads",
+    "text": "每天都在手動複製貼上整理 Notion 嗎？這篇 Make.com 自動化實戰教學帶你用零程式碼串接 AI 摘要與每日通知，省下超多時間！#Make.com教學 #Notion自動化 #AI工作流",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/make-ai-automation-line-notion-tutorial/?utm_source=threads&utm_medium=social&utm_campaign=make-ai-automation-line-notion-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:38:48.420+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1796251128421-2",
+    "articleSlug": "make-ai-automation-line-notion-tutorial",
+    "platform": "facebook",
+    "text": "【AI 工具實驗室新文章】厭倦了每天重複的行政庶務與手動搬運資料嗎？我們為你整理了 Make.com 與 Notion AI 的深度串接教學。不僅價格極具競爭力（入門只要台幣 300 多元），更能讓你的工作效率直接翻倍！完整教學與優缺點分析趕快點進來看。",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/make-ai-automation-line-notion-tutorial/?utm_source=facebook&utm_medium=social&utm_campaign=make-ai-automation-line-notion-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:38:48.420+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1796251128421-3",
+    "articleSlug": "make-ai-automation-line-notion-tutorial",
+    "platform": "x",
+    "text": "零程式碼打造自動化工作流！Make.com 串接 Notion AI 完整教學，教你如何自動化處理每日筆記與摘要。#Make #Notion #自動化",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/make-ai-automation-line-notion-tutorial/?utm_source=x&utm_medium=social&utm_campaign=make-ai-automation-line-notion-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:38:48.420+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1796251128421-4",
+    "articleSlug": "make-ai-automation-line-notion-tutorial",
+    "platform": "telegram",
+    "text": "Make.com 自動化實戰教學來囉！零程式碼串接 Notion AI 與各種雲端工具，內含詳細價格換算、比較表格與優缺點分析，立即提升你的生產力：",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/make-ai-automation-line-notion-tutorial/?utm_source=telegram&utm_medium=social&utm_campaign=make-ai-automation-line-notion-tutorial",
+    "status": "pending",
+    "createdAt": "2026-12-03T06:38:48.420+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]
