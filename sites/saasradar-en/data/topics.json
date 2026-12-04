@@ -139,7 +139,7 @@
     ],
     "targetKeyword": "Cloudways review 2026",
     "priority": 82,
-    "status": "pending"
+    "status": "published"
   },
   {
     "id": "en-topic-011",
@@ -222,6 +222,62 @@
       "cloudways"
     ],
     "targetKeyword": "hostinger vs cloudways saas hosting",
+    "priority": 4,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-017",
+    "slug": "notion-ai-vs-writesonic-content-workflow-2026",
+    "title": "Notion AI vs Writesonic: Which AI Writing Tool Wins in 2026?",
+    "type": "comparison",
+    "category": "AI Writing & SEO",
+    "tools": [
+      "notion",
+      "writesonic"
+    ],
+    "targetKeyword": "notion ai vs writesonic",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-018",
+    "slug": "make-elevenlabs-automated-voiceover-pipeline-tutorial",
+    "title": "How to Build an Automated Voiceover Pipeline with Make and ElevenLabs",
+    "type": "tutorial",
+    "category": "Automation & AI Workflows",
+    "tools": [
+      "make",
+      "elevenlabs"
+    ],
+    "targetKeyword": "make automation elevenlabs tutorial",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-019",
+    "slug": "best-ai-productivity-security-stack-solopreneurs-2026",
+    "title": "Best AI Productivity and Security Tech Stack for Solopreneurs in 2026",
+    "type": "roundup",
+    "category": "Security & Privacy",
+    "tools": [
+      "notion",
+      "nordvpn"
+    ],
+    "targetKeyword": "ai productivity security stack",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-020",
+    "slug": "canva-heygen-ai-marketing-design-review-2026",
+    "title": "Canva Pro and HeyGen Review: Scaling AI Marketing Assets in 2026",
+    "type": "review",
+    "category": "AI Design & Creative",
+    "tools": [
+      "canva",
+      "heygen"
+    ],
+    "targetKeyword": "canva pro heygen review",
     "priority": 4,
     "status": "pending"
   }

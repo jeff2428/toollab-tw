@@ -1,35 +1,35 @@
 {
-  "checkedAt": "2026-12-03T06:42:20.313+08:00",
+  "checkedAt": "2026-12-04T10:02:06.562+08:00",
   "status": "healthy",
-  "totalArticles": 30,
-  "totalPendingTopics": 26,
+  "totalArticles": 33,
+  "totalPendingTopics": 27,
   "sites": [
     {
       "siteId": "toollab-tw",
-      "checkedAt": "2026-12-03T06:42:20.312+08:00",
+      "checkedAt": "2026-12-04T10:02:06.560+08:00",
       "status": "healthy",
-      "articleCount": 11,
-      "pendingTopics": 9,
+      "articleCount": 12,
+      "pendingTopics": 8,
       "activeAffiliateLinks": 0,
       "placeholderAffiliateLinks": 12,
       "issues": []
     },
     {
       "siteId": "saasradar-en",
-      "checkedAt": "2026-12-03T06:42:20.312+08:00",
+      "checkedAt": "2026-12-04T10:02:06.561+08:00",
       "status": "healthy",
-      "articleCount": 9,
-      "pendingTopics": 7,
+      "articleCount": 10,
+      "pendingTopics": 10,
       "activeAffiliateLinks": 0,
       "placeholderAffiliateLinks": 10,
       "issues": []
     },
     {
       "siteId": "tripdeals-tw",
-      "checkedAt": "2026-12-03T06:42:20.313+08:00",
+      "checkedAt": "2026-12-04T10:02:06.562+08:00",
       "status": "healthy",
-      "articleCount": 10,
-      "pendingTopics": 10,
+      "articleCount": 11,
+      "pendingTopics": 9,
       "activeAffiliateLinks": 0,
       "placeholderAffiliateLinks": 8,
       "issues": []
