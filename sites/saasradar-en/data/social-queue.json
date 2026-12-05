@@ -406,5 +406,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796461132050-1",
+    "articleSlug": "elevenlabs-pricing-review-2026",
+    "platform": "threads",
+    "text": "Debating between ElevenLabs Starter and Creator tiers in 2026? We tested character limits, voice cloning realism, and AI dubbing. Here is our breakdown of whether the $5/mo Starter tier is enough for your channel.",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/elevenlabs-pricing-review-2026/?utm_source=threads&utm_medium=social&utm_campaign=elevenlabs-pricing-review-2026",
+    "status": "pending",
+    "createdAt": "2026-12-05T16:58:52.050+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796461132050-2",
+    "articleSlug": "elevenlabs-pricing-review-2026",
+    "platform": "facebook",
+    "text": "Looking to upgrade your production workflow in 2026? Check out our hands-on review of ElevenLabs pricing, voice cloning capabilities, and how the Starter plan stacks up against the Creator tier for video creators.",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/elevenlabs-pricing-review-2026/?utm_source=facebook&utm_medium=social&utm_campaign=elevenlabs-pricing-review-2026",
+    "status": "pending",
+    "createdAt": "2026-12-05T16:58:52.050+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796461132050-3",
+    "articleSlug": "elevenlabs-pricing-review-2026",
+    "platform": "x",
+    "text": "Is ElevenLabs still the king of AI voice synthesis in 2026? We ran extensive tests on the $5/mo Starter plan vs the Creator tier to see which character allowance gives the best ROI for modern creators. Full review:",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/elevenlabs-pricing-review-2026/?utm_source=x&utm_medium=social&utm_campaign=elevenlabs-pricing-review-2026",
+    "status": "pending",
+    "createdAt": "2026-12-05T16:58:52.050+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "saasradar-en-soc-1796461132050-4",
+    "articleSlug": "elevenlabs-pricing-review-2026",
+    "platform": "telegram",
+    "text": "Full 2026 ElevenLabs Pricing & Quality Review: A detailed look at the Starter vs Creator tiers, instant voice cloning, and AI dubbing workflows for modern creators.",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/saasradar-en/articles/elevenlabs-pricing-review-2026/?utm_source=telegram&utm_medium=social&utm_campaign=elevenlabs-pricing-review-2026",
+    "status": "pending",
+    "createdAt": "2026-12-05T16:58:52.050+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]

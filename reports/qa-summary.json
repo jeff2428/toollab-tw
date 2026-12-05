@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-04T10:01:53.580+08:00",
+  "checkedAt": "2026-12-05T17:00:06.507+08:00",
   "passed": true,
-  "totalArticles": 33,
+  "totalArticles": 36,
   "totalTools": 30,
   "sites": [
     {
       "siteId": "toollab-tw",
-      "checkedAt": "2026-12-04T10:01:47.692+08:00",
+      "checkedAt": "2026-12-05T17:00:01.518+08:00",
       "passed": true,
-      "articleCount": 12,
+      "articleCount": 13,
       "catalogCount": 12,
       "errors": [],
       "warnings": [],
@@ -89,9 +89,9 @@
     },
     {
       "siteId": "saasradar-en",
-      "checkedAt": "2026-12-04T10:01:49.132+08:00",
+      "checkedAt": "2026-12-05T17:00:02.505+08:00",
       "passed": true,
-      "articleCount": 10,
+      "articleCount": 11,
       "catalogCount": 10,
       "errors": [],
       "warnings": [],
@@ -160,9 +160,9 @@
     },
     {
       "siteId": "tripdeals-tw",
-      "checkedAt": "2026-12-04T10:01:53.579+08:00",
+      "checkedAt": "2026-12-05T17:00:06.507+08:00",
       "passed": true,
-      "articleCount": 11,
+      "articleCount": 12,
       "catalogCount": 8,
       "errors": [],
       "warnings": [],
