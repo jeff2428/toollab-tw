@@ -198,7 +198,7 @@
     ],
     "targetKeyword": "台灣 WordPress 主機推薦 2026",
     "priority": 82,
-    "status": "pending"
+    "status": "published"
   },
   {
     "id": "topic-015",
@@ -285,6 +285,61 @@
     ],
     "targetKeyword": "Hostinger 評價 續約價格",
     "priority": 72,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-021",
+    "slug": "cursor-ai-coding-workflow-tutorial-2026",
+    "title": "Cursor AI 程式開發實戰：台灣工程師如何用 AI 提升 3 倍coding效率",
+    "type": "tutorial",
+    "category": "ai-saas",
+    "tools": [
+      "cursor"
+    ],
+    "targetKeyword": "Cursor AI 教學",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-022",
+    "slug": "heygen-elevenlabs-ai-video-localization-2026",
+    "title": "HeyGen 與 ElevenLabs 組合拳：台灣跨境電商如何打造多語系 AI 影音行銷",
+    "type": "tutorial",
+    "category": "ai-saas",
+    "tools": [
+      "heygen",
+      "elevenlabs"
+    ],
+    "targetKeyword": "AI 影音生成工具",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-023",
+    "slug": "notion-ai-perplexity-pro-knowledge-management-2026",
+    "title": "Notion AI 對決 Perplexity Pro：台灣知識工作者的最強 AI 筆記與研究工作流",
+    "type": "comparison",
+    "category": "ai-saas",
+    "tools": [
+      "notion",
+      "perplexity"
+    ],
+    "targetKeyword": "Notion AI 評價",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-024",
+    "slug": "nordvpn-surfshark-developer-security-taiwan-2026",
+    "title": "開發者資安必備：NordVPN 與 Surfshark 在台灣跨區存取 AI 開源模型的連線實測",
+    "type": "review",
+    "category": "ai-saas",
+    "tools": [
+      "nordvpn",
+      "surfshark"
+    ],
+    "targetKeyword": "VPN 推薦台灣",
+    "priority": 4,
     "status": "pending"
   }
 ]

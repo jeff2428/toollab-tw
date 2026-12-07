@@ -502,5 +502,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "tripdeals-tw-soc-1796636857793-1",
+    "articleSlug": "nordvpn-travel-booking-security-guide-2026",
+    "platform": "threads",
+    "text": "出國訂機票飯店總是覺得被大數據坑殺嗎？教你用 NordVPN 跨區比價，搭配 Trip.com 一站式預訂，幫自己省下冤枉錢！還有出國連飯店 Wi-Fi 的資安防護全攻略，點進來看詳細評測！",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/tripdeals-tw/articles/nordvpn-travel-booking-security-guide-2026/?utm_source=threads&utm_medium=social&utm_campaign=nordvpn-travel-booking-security-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-07T17:47:37.793+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "tripdeals-tw-soc-1796636857793-2",
+    "articleSlug": "nordvpn-travel-booking-security-guide-2026",
+    "platform": "facebook",
+    "text": "【旅遊資安與省錢攻略】出國機票和飯店怎麼買最便宜？很多人不知道機票會因為你的 IP 位置而有隱藏價差！本文實測透過 NordVPN 進行跨區比價，不僅能避開大數據殺熟，還能在國外飯店安全連線公共 Wi-Fi 刷卡訂房。搭配 Trip.com 的一站式預訂與中文客服，讓你的海外自由行安全又省荷包！完整評測與比較表趕快收藏起來：",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/tripdeals-tw/articles/nordvpn-travel-booking-security-guide-2026/?utm_source=facebook&utm_medium=social&utm_campaign=nordvpn-travel-booking-security-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-07T17:47:37.793+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "tripdeals-tw-soc-1796636857793-3",
+    "articleSlug": "nordvpn-travel-booking-security-guide-2026",
+    "platform": "x",
+    "text": "出國機票飯店怎麼買最便宜？善用 NordVPN 跨區比價與 Trip.com 一站式預訂，破解隱藏價差並保護海外 Wi-Fi 資安！",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/tripdeals-tw/articles/nordvpn-travel-booking-security-guide-2026/?utm_source=x&utm_medium=social&utm_campaign=nordvpn-travel-booking-security-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-07T17:47:37.793+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "tripdeals-tw-soc-1796636857793-4",
+    "articleSlug": "nordvpn-travel-booking-security-guide-2026",
+    "platform": "telegram",
+    "text": "✈️ 旅遊省錢與資安指南：教你用 NordVPN 跨區買便宜機票，並在國外安全連公用 Wi-Fi！",
+    "url": "https://jeff2428.github.io/toollab-tw/sites/tripdeals-tw/articles/nordvpn-travel-booking-security-guide-2026/?utm_source=telegram&utm_medium=social&utm_campaign=nordvpn-travel-booking-security-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-07T17:47:37.793+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]
