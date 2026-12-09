@@ -281,6 +281,62 @@
     ],
     "targetKeyword": "Trip.com 機票優惠 2026",
     "priority": 4,
+    "status": "published"
+  },
+  {
+    "id": "tripdeals-tw-topic-021",
+    "slug": "taiwan-hsr-pass-klook-kkday-discount-2026",
+    "title": "台灣高鐵國旅聯票優惠攻略：Klook 與 KKday 怎麼買最省錢？",
+    "type": "comparison",
+    "category": "travel-tw",
+    "tools": [
+      "klook",
+      "kkday"
+    ],
+    "targetKeyword": "台灣高鐵優惠 國旅聯票 Klook KKday",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-022",
+    "slug": "tokyo-hotel-booking-agoda-booking-2026",
+    "title": "東京住宿訂房網怎麼選？Agoda 與 Booking.com 價格與評價比較",
+    "type": "comparison",
+    "category": "travel-tw",
+    "tools": [
+      "agoda",
+      "booking"
+    ],
+    "targetKeyword": "東京訂房 Agoda Booking 比較",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-023",
+    "slug": "global-esim-djb-airalo-review-2026",
+    "title": "出國上網 eSIM 推薦：DJB 與 Airalo 訊號、價格與流量實測評價",
+    "type": "review",
+    "category": "travel-tw",
+    "tools": [
+      "djb-esim",
+      "airalo"
+    ],
+    "targetKeyword": "出國 eSIM 推薦 DJB Airalo",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-024",
+    "slug": "cheap-flight-tripcom-nordvpn-tips-2026",
+    "title": "機票怎麼買最便宜？Trip.com 訂票技巧與 NordVPN 跨區比價密技",
+    "type": "tutorial",
+    "category": "travel-tw",
+    "tools": [
+      "tripcom",
+      "nordvpn"
+    ],
+    "targetKeyword": "Trip.com 機票 訂票 跨區比價",
+    "priority": 4,
     "status": "pending"
   }
 ]
