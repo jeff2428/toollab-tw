@@ -562,5 +562,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797005888044-1",
+    "articleSlug": "nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "platform": "threads",
+    "text": "身在台灣總是被「此服務尚未在您的地區開放」擋在門外？實測 NordVPN 跨區解鎖美版限定 AI 新功能，搭配 NordLynx 專利協定低延遲實測，連線美西實測跑出近 400Mbps！換算每月只要約台幣 112 元，附完整無痕避開風控實戰教學。",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/nordvpn-taiwan-ai-region-unlock-guide-2026/?utm_source=threads&utm_medium=social&utm_campaign=nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-12T00:18:08.044+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797005888044-2",
+    "articleSlug": "nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "platform": "facebook",
+    "text": "【2026 台灣實測】海外又有超強 AI 工具發表，但台灣 IP 總是被擋在外頭？盲目使用免費 Proxy 當心你的 API 金鑰被竊聽！本篇 ToolLab TW 帶來完整教學，實測如何運用 NordVPN 穩定跨區美日搶先體驗新功能，並分析 NordVPN vs Surfshark 的性價比與資安防護表現。",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/nordvpn-taiwan-ai-region-unlock-guide-2026/?utm_source=facebook&utm_medium=social&utm_campaign=nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-12T00:18:08.044+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797005888044-3",
+    "articleSlug": "nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "platform": "x",
+    "text": "實測 2026 跨區玩海外搶先版 AI 工具的最佳解法！NordVPN 美西延遲與串流表現實測：NordLynx 協定加持下延遲僅 130ms，更有威脅防護阻擋釣魚惡意網域。每月 $3.39（約 NT$112）到底值不值得入手？完整評測在此：",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/nordvpn-taiwan-ai-region-unlock-guide-2026/?utm_source=x&utm_medium=social&utm_campaign=nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-12T00:18:08.044+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797005888044-4",
+    "articleSlug": "nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "platform": "telegram",
+    "text": "🔥 2026 跨區 AI 工具實測：如何第一時間解鎖海外限定 AI 服務？\n\n很多頂級 AI 工具的新功能初期只開放美英日測試。我們實測了 NordVPN 的跨區表現與速度：\n\n1. 台灣直連美西節點下載達 400Mbps，延遲 130ms 表現極穩。\n2. 獨家威脅防護，阻擋山寨 AI 工具釣魚網站。\n3. 換算台幣每月僅約 112 元。\n\n多人小團隊亦可考慮無裝置上限的 Surfshark（約 NT$72/月），完整教學已更新於網站！",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/nordvpn-taiwan-ai-region-unlock-guide-2026/?utm_source=telegram&utm_medium=social&utm_campaign=nordvpn-taiwan-ai-region-unlock-guide-2026",
+    "status": "pending",
+    "createdAt": "2026-12-12T00:18:08.044+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]

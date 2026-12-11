@@ -279,6 +279,61 @@
     ],
     "targetKeyword": "canva pro heygen review",
     "priority": 4,
+    "status": "published"
+  },
+  {
+    "id": "saasradar-en-topic-021",
+    "slug": "make-canva-automated-design-workflow-tutorial",
+    "title": "How to Automate AI Design Assets with Make and Canva Pro",
+    "type": "tutorial",
+    "category": "Automation",
+    "tools": [
+      "make",
+      "canva"
+    ],
+    "targetKeyword": "automate ai design make canva",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-022",
+    "slug": "writesonic-vs-writesonic-alternatives-seo-2026",
+    "title": "Writesonic vs Competitors: Best AI SEO Writing Tool in 2026",
+    "type": "comparison",
+    "category": "AI Writing",
+    "tools": [
+      "writesonic"
+    ],
+    "targetKeyword": "writesonic alternative ai seo",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-023",
+    "slug": "best-ai-content-and-voice-stack-creators-2026",
+    "title": "Best AI Content & Voice Stack for Creators in 2026",
+    "type": "roundup",
+    "category": "Content Creation",
+    "tools": [
+      "elevenlabs",
+      "heygen",
+      "writesonic"
+    ],
+    "targetKeyword": "ai content and voice stack",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-024",
+    "slug": "hostinger-cloud-hosting-saas-review-2026",
+    "title": "Hostinger Cloud Hosting Review 2026: Is It Good for SaaS?",
+    "type": "review",
+    "category": "Cloud Hosting",
+    "tools": [
+      "hostinger"
+    ],
+    "targetKeyword": "hostinger cloud hosting review saas",
+    "priority": 4,
     "status": "pending"
   }
 ]
