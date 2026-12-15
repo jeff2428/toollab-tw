@@ -256,7 +256,7 @@
     ],
     "targetKeyword": "Surfshark 評價 2026",
     "priority": 75,
-    "status": "pending"
+    "status": "published"
   },
   {
     "id": "topic-019",
@@ -339,6 +339,62 @@
       "surfshark"
     ],
     "targetKeyword": "VPN 推薦台灣",
+    "priority": 4,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-025",
+    "slug": "cursor-ai-development-workflow-tutorial",
+    "title": "Cursor AI 程式開發實戰：台灣工程師如何利用 AI 輔助完成自動化專案",
+    "type": "tutorial",
+    "category": "ai-saas",
+    "tools": [
+      "cursor",
+      "make"
+    ],
+    "targetKeyword": "Cursor AI 開發教學",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-026",
+    "slug": "heygen-elevenlabs-ai-video-localization-guide",
+    "title": "HeyGen 與 ElevenLabs 跨國影片本地化實測：打造自然 AI 語音與數位分身",
+    "type": "review",
+    "category": "ai-saas",
+    "tools": [
+      "heygen",
+      "elevenlabs"
+    ],
+    "targetKeyword": "AI 影音生成工具推薦",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-027",
+    "slug": "notion-ai-perplexity-knowledge-management",
+    "title": "Notion AI 結合 Perplexity Pro：台灣知識工作者的極致 AI 筆記工作流",
+    "type": "tutorial",
+    "category": "ai-saas",
+    "tools": [
+      "notion",
+      "perplexity"
+    ],
+    "targetKeyword": "AI 生產力工具整合",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "toollab-tw-topic-028",
+    "slug": "hostinger-cloudways-ai-saas-website-hosting",
+    "title": "Hostinger 與 Cloudways 架站主機比較：AI SaaS 網站的高效能主機選擇指南",
+    "type": "comparison",
+    "category": "ai-saas",
+    "tools": [
+      "hostinger",
+      "cloudways"
+    ],
+    "targetKeyword": "AI 網站架設主機推薦",
     "priority": 4,
     "status": "pending"
   }
