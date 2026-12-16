@@ -338,5 +338,61 @@
     "targetKeyword": "Trip.com 機票 訂票 跨區比價",
     "priority": 4,
     "status": "published"
+  },
+  {
+    "id": "tripdeals-tw-topic-025",
+    "slug": "taiwan-thsr-discount-ticket-klook-kkday-2026",
+    "title": "2026高鐵國旅聯票優惠攻略：Klook與KKday購票折扣碼全解析",
+    "type": "comparison",
+    "category": "travel-tw",
+    "tools": [
+      "klook",
+      "kkday"
+    ],
+    "targetKeyword": "高鐵國旅聯票優惠",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-026",
+    "slug": "agoda-booking-taiwan-hotel-coupon-2026",
+    "title": "2026台灣國內住宿訂房網推薦：Agoda與Booking.com隱藏優惠碼比較",
+    "type": "comparison",
+    "category": "travel-tw",
+    "tools": [
+      "agoda",
+      "booking"
+    ],
+    "targetKeyword": "台灣訂房優惠碼",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-027",
+    "slug": "djb-airalo-taiwan-outbound-esim-2026",
+    "title": "2026國人出國網卡推薦：DJB eSIM與Airalo日韓歐美方案實測",
+    "type": "review",
+    "category": "travel-tw",
+    "tools": [
+      "djb-esim",
+      "airalo"
+    ],
+    "targetKeyword": "國出國網卡推薦",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "tripdeals-tw-topic-028",
+    "slug": "tripcom-flight-ticket-booking-tutorial-2026",
+    "title": "2026 Trip.com機票訂購教學與信用卡折扣優惠總整理",
+    "type": "tutorial",
+    "category": "travel-tw",
+    "tools": [
+      "tripcom",
+      "nordvpn"
+    ],
+    "targetKeyword": "Trip.com機票折扣",
+    "priority": 4,
+    "status": "pending"
   }
 ]
