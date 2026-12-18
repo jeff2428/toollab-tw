@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-16T20:13:13.065+08:00",
+  "checkedAt": "2026-12-18T14:34:15.241+08:00",
   "passed": true,
-  "totalArticles": 51,
+  "totalArticles": 54,
   "totalTools": 30,
   "sites": [
     {
       "siteId": "toollab-tw",
-      "checkedAt": "2026-12-16T20:13:07.436+08:00",
+      "checkedAt": "2026-12-18T14:34:11.323+08:00",
       "passed": true,
-      "articleCount": 18,
+      "articleCount": 19,
       "catalogCount": 12,
       "errors": [],
       "warnings": [],
@@ -83,15 +83,15 @@
           "slug": "perplexity",
           "url": "https://www.perplexity.ai/",
           "ok": true,
-          "status": 200
+          "status": 403
         }
       ]
     },
     {
       "siteId": "saasradar-en",
-      "checkedAt": "2026-12-16T20:13:08.761+08:00",
+      "checkedAt": "2026-12-18T14:34:12.213+08:00",
       "passed": true,
-      "articleCount": 16,
+      "articleCount": 17,
       "catalogCount": 10,
       "errors": [],
       "warnings": [],
@@ -160,9 +160,9 @@
     },
     {
       "siteId": "tripdeals-tw",
-      "checkedAt": "2026-12-16T20:13:13.065+08:00",
+      "checkedAt": "2026-12-18T14:34:15.241+08:00",
       "passed": true,
-      "articleCount": 17,
+      "articleCount": 18,
       "catalogCount": 8,
       "errors": [],
       "warnings": [],
@@ -189,7 +189,7 @@
           "slug": "booking",
           "url": "https://www.booking.com/index.zh-tw.html",
           "ok": true,
-          "status": 200
+          "status": 202
         },
         {
           "slug": "airalo",

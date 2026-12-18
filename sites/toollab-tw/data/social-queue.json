@@ -706,5 +706,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797575338051-1",
+    "articleSlug": "ai-seo-content-workflow-2026",
+    "platform": "threads",
+    "text": "2026 企業行銷人必看！我們實測了一套最強 AI SEO 內容工作流：Perplexity 查證 + Writesonic 初稿 + Notion 協作。擺脫 AI 幻覺與流量低迷，三個人就能幹掉過去十人的團隊效率！完整拆解看這邊。",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/ai-seo-content-workflow-2026/?utm_source=threads&utm_medium=social&utm_campaign=ai-seo-content-workflow-2026",
+    "status": "pending",
+    "createdAt": "2026-12-18T14:28:58.051+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797575338051-2",
+    "articleSlug": "ai-seo-content-workflow-2026",
+    "platform": "facebook",
+    "text": "【AI 工具實驗室實戰指南】還在用 ChatGPT 盲目產出沒有流量的 SEO 文章嗎？2026 年最成熟的企業行銷 AI 工作流已經出爐！我們完整解析如何結合 Perplexity Pro 的深度查證、Writesonic 的 SEO 結構化寫作，以及 Notion AI 的團隊協作管理。每個月只要合乎成本的投資，就能讓你的內容產出效率直接翻三倍！點擊內文看詳細比較表格與實戰拆解。",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/ai-seo-content-workflow-2026/?utm_source=facebook&utm_medium=social&utm_campaign=ai-seo-content-workflow-2026",
+    "status": "pending",
+    "createdAt": "2026-12-18T14:28:58.051+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797575338051-3",
+    "articleSlug": "ai-seo-content-workflow-2026",
+    "platform": "x",
+    "text": "2026 AI SEO Content Workflow for Marketing Teams: Perplexity for research, Writesonic for SEO drafts, and Notion AI for team collaboration. Boost your organic traffic today!",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/ai-seo-content-workflow-2026/?utm_source=x&utm_medium=social&utm_campaign=ai-seo-content-workflow-2026",
+    "status": "pending",
+    "createdAt": "2026-12-18T14:28:58.051+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797575338051-4",
+    "articleSlug": "ai-seo-content-workflow-2026",
+    "platform": "telegram",
+    "text": "🚀 2026 企業行銷部 AI SEO 內容工作流大公開！\n\n想知道如何結合 Perplexity、Writesonic 與 Notion AI 打造高流量內容產線嗎？這篇實戰指南為你詳細拆解成本、優缺點與台灣在地化應用情境！",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/ai-seo-content-workflow-2026/?utm_source=telegram&utm_medium=social&utm_campaign=ai-seo-content-workflow-2026",
+    "status": "pending",
+    "createdAt": "2026-12-18T14:28:58.051+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]

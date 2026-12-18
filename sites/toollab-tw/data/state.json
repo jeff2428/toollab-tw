@@ -1,18 +1,18 @@
 {
-  "lastPipelineRun": "2026-12-16T20:13:32.753+08:00",
-  "lastContentGeneratedAt": "2026-12-16T04:13:32.621+08:00",
-  "lastExchangeRateUpdate": "2026-12-16T20:13:02.092+08:00",
+  "lastPipelineRun": "2026-12-18T14:34:34.609+08:00",
+  "lastContentGeneratedAt": "2026-12-18T14:28:58.052+08:00",
+  "lastExchangeRateUpdate": "2026-12-18T14:25:35.634+08:00",
   "lastThreadsTokenRefresh": null,
-  "lastHealthCheckAt": "2026-12-16T20:13:32.737+08:00",
+  "lastHealthCheckAt": "2026-12-18T14:34:34.606+08:00",
   "consecutiveFailures": 0,
   "dailyCounters": {
-    "date": "2026-12-16",
+    "date": "2026-12-18",
     "articlesGenerated": 1,
     "socialPublished": 0
   },
   "lastHealthSummary": {
     "status": "healthy",
-    "articleCount": 18,
+    "articleCount": 19,
     "activeAffiliateLinks": 0,
     "placeholderAffiliateLinks": 12
   }
