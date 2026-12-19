@@ -754,5 +754,53 @@
     "publishedAt": null,
     "externalId": null,
     "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797660202774-1",
+    "articleSlug": "hostinger-2026-review-taiwan",
+    "platform": "threads",
+    "text": "2026 想用 WordPress 架站卻不知道怎麼挑主機？實測 Hostinger 新加坡機房與續約價格拆解！新手不到 100 元台幣搞定，但合約續訂藏著什麼細節？完整評測奉上 👇 #WordPress架站 #Hostinger評價 #自媒體架站",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/hostinger-2026-review-taiwan/?utm_source=threads&utm_medium=social&utm_campaign=hostinger-2026-review-taiwan",
+    "status": "pending",
+    "createdAt": "2026-12-19T14:03:22.774+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797660202774-2",
+    "articleSlug": "hostinger-2026-review-taiwan",
+    "platform": "facebook",
+    "text": "【2026 虛擬主機實測】平價王者 Hostinger 真的適合台灣新手嗎？我們實測了新加坡機房的 Ping 值，並深入分析了 LiteSpeed 伺服器表現。同時為大家拆解首購 $2.99/mo 到期後的真實續約成本，還在猶豫該選平價 Hostinger 還是效能派 Cloudways 的朋友必看！",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/hostinger-2026-review-taiwan/?utm_source=facebook&utm_medium=social&utm_campaign=hostinger-2026-review-taiwan",
+    "status": "pending",
+    "createdAt": "2026-12-19T14:03:22.774+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797660202774-3",
+    "articleSlug": "hostinger-2026-review-taiwan",
+    "platform": "x",
+    "text": "想要在 2026 架設個人 WordPress 站點？Hostinger 台灣實測出爐：新加坡節點連線速度、LiteSpeed 效能表現與續約成本避坑指南，幫助你用最划算的預算一次到位。",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/hostinger-2026-review-taiwan/?utm_source=x&utm_medium=social&utm_campaign=hostinger-2026-review-taiwan",
+    "status": "pending",
+    "createdAt": "2026-12-19T14:03:22.774+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
+  },
+  {
+    "id": "toollab-tw-soc-1797660202774-4",
+    "articleSlug": "hostinger-2026-review-taiwan",
+    "platform": "telegram",
+    "text": "🚀【Hostinger 2026 台灣實測評測】\n想低成本開啟 WordPress 架站？每月不到 100 元台幣的 Hostinger 是許多新手首選，但續約價格如何避坑？與全託管 Cloudways 相比效能差多少？詳細分析與購買指南點擊閱讀完整文章！",
+    "url": "https://jeff2428.github.io/toollab-tw/articles/hostinger-2026-review-taiwan/?utm_source=telegram&utm_medium=social&utm_campaign=hostinger-2026-review-taiwan",
+    "status": "pending",
+    "createdAt": "2026-12-19T14:03:22.774+08:00",
+    "publishedAt": null,
+    "externalId": null,
+    "note": "skipped (unconfigured)"
   }
 ]

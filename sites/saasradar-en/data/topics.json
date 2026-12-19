@@ -335,5 +335,60 @@
     "targetKeyword": "hostinger cloud hosting review saas",
     "priority": 4,
     "status": "published"
+  },
+  {
+    "id": "saasradar-en-topic-025",
+    "slug": "elevenlabs-vs-heygen-voice-avatar-comparison-2026",
+    "title": "ElevenLabs vs HeyGen: Ultimate AI Voice and Avatar Comparison for 2026",
+    "type": "comparison",
+    "category": "AI Audio & Video",
+    "tools": [
+      "elevenlabs",
+      "heygen"
+    ],
+    "targetKeyword": "elevenlabs vs heygen",
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-026",
+    "slug": "make-notion-ai-agent-workflow-tutorial",
+    "title": "How to Build an Automated AI Research Agent with Make and Notion AI",
+    "type": "tutorial",
+    "category": "Automation & AI Workflows",
+    "tools": [
+      "make",
+      "notion"
+    ],
+    "targetKeyword": "make notion ai automation workflow",
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-027",
+    "slug": "writesonic-seo-content-scaling-review-2026",
+    "title": "Writesonic SEO Review 2026: Can It Scale Your Programmatic Content?",
+    "type": "review",
+    "category": "AI Writing & SEO",
+    "tools": [
+      "writesonic"
+    ],
+    "targetKeyword": "writesonic seo review",
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "id": "saasradar-en-topic-028",
+    "slug": "best-ai-design-security-stack-remote-teams-2026",
+    "title": "Best AI Design and Security Tech Stack for Remote Teams in 2026",
+    "type": "roundup",
+    "category": "Security & Privacy",
+    "tools": [
+      "canva",
+      "nordvpn"
+    ],
+    "targetKeyword": "best ai security stack remote teams",
+    "priority": 4,
+    "status": "published"
   }
 ]
