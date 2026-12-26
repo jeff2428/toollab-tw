@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T15:33:42.759+08:00",
+  "checkedAt": "2026-12-26T15:07:31.076+08:00",
   "status": "action_required",
   "totalArticles": 60,
   "totalPendingTopics": 24,
   "sites": [
     {
       "siteId": "toollab-tw",
-      "checkedAt": "2026-12-25T15:33:42.757+08:00",
+      "checkedAt": "2026-12-26T15:07:31.075+08:00",
       "status": "healthy",
       "articleCount": 21,
       "pendingTopics": 7,
@@ -16,7 +16,7 @@
     },
     {
       "siteId": "saasradar-en",
-      "checkedAt": "2026-12-25T15:33:42.758+08:00",
+      "checkedAt": "2026-12-26T15:07:31.075+08:00",
       "status": "healthy",
       "articleCount": 19,
       "pendingTopics": 9,
@@ -26,7 +26,7 @@
     },
     {
       "siteId": "tripdeals-tw",
-      "checkedAt": "2026-12-25T15:33:42.759+08:00",
+      "checkedAt": "2026-12-26T15:07:31.076+08:00",
       "status": "healthy",
       "articleCount": 20,
       "pendingTopics": 8,

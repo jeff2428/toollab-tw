@@ -1,6 +1,6 @@
 {
   "siteId": "tripdeals-tw",
-  "checkedAt": "2026-12-25T15:33:21.538+08:00",
+  "checkedAt": "2026-12-26T15:07:12.296+08:00",
   "passed": true,
   "articleCount": 20,
   "catalogCount": 8,
@@ -29,7 +29,7 @@
       "slug": "booking",
       "url": "https://www.booking.com/index.zh-tw.html",
       "ok": true,
-      "status": 202
+      "status": 200
     },
     {
       "slug": "airalo",
