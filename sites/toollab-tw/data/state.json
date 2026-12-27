@@ -1,12 +1,12 @@
 {
-  "lastPipelineRun": "2026-12-26T15:07:31.078+08:00",
+  "lastPipelineRun": "2026-12-27T14:59:00.910+08:00",
   "lastContentGeneratedAt": "2026-12-20T14:04:04.502+08:00",
-  "lastExchangeRateUpdate": "2026-12-26T15:07:04.065+08:00",
+  "lastExchangeRateUpdate": "2026-12-27T14:58:33.179+08:00",
   "lastThreadsTokenRefresh": null,
-  "lastHealthCheckAt": "2026-12-26T15:07:31.075+08:00",
+  "lastHealthCheckAt": "2026-12-27T14:59:00.906+08:00",
   "consecutiveFailures": 0,
   "dailyCounters": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "articlesGenerated": 0,
     "socialPublished": 0
   },
