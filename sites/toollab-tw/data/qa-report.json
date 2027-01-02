@@ -1,6 +1,6 @@
 {
   "siteId": "toollab-tw",
-  "checkedAt": "2027-01-01T16:00:29.074+08:00",
+  "checkedAt": "2027-01-02T15:39:05.649+08:00",
   "passed": true,
   "articleCount": 21,
   "catalogCount": 12,
@@ -77,7 +77,7 @@
       "slug": "perplexity",
       "url": "https://www.perplexity.ai/",
       "ok": true,
-      "status": 403
+      "status": 200
     }
   ]
 }
